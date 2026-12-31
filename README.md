@@ -158,6 +158,7 @@ alumni Tri Dao, Dan Fu, and many others. A goldmine.
 
 ## News
 - [SemiAnalysis](https://www.semianalysis.com/)
+- [FastGPU Cloud GPU Price Index & vLLM Benchmarks](https://fastgpu.co/price-index) - Live cloud GPU rental rates across 69 providers and timed vLLM serving benchmarks (CC BY 4.0).
 
 
 ## Technical Blog Posts
